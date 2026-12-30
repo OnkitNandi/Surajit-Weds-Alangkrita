@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0"
+    />
+    <title>শুভ পরিণয় | সুরজিৎ ও অলংকৃতা</title>
+
+    <!-- WhatsApp & Social Media Link Preview (Open Graph Tags) -->
+    <meta property="og:title" content="শুভ পরিণয় — সুরজিৎ ও অলংকৃতা" />
+    <meta
+      property="og:description"
+      content="আগামী ১৯শে ফেব্রুয়ারি ২০২৭ (৬ই ফাল্গুন) আমাদের শুভ বিবাহ অনুষ্ঠানে আপনার সাদর উপস্থিতি একান্ত কাম্য।"
+    />
+    <meta property="og:image" content="assets/couple.jpeg" />
+    <meta property="og:type" content="website" />
+
+    <!-- Google Fonts for Royal Bengali & English Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Galada&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ==========================================
+         1. ENVELOPE OVERLAY SCREEN (ROYAL RED)
+    =========================================== -->
+    <div id="envelope-screen" class="envelope-screen">
+      <!-- Animated Floating Alpana / Mandala Background -->
+      <div class="bg-mandala mandala-top-left">
+        <svg
+          viewBox="0 0 200 200"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="100"
+            cy="100"
+            r="90"
+            stroke="#D4AF37"
+            stroke-width="1"
+            stroke-dasharray="4 4"
+          />
+          <circle
+            cx="100"
+            cy="100"
+            r="72"
+            stroke="#D4AF37"
+            stroke-width="1.5"
+          />
+          <circle
+            cx="100"
+            cy="100"
+            r="50"
+            stroke="#D4AF37"
+            stroke-width="1"
+            stroke-dasharray="2 6"
+          />
+          <path
+            d="M100 10 L112 45 L145 30 L130 63 L165 75 L130 87 L145 120 L112 105 L100 140 L88 105 L55 120 L70 87 L35 75 L70 63 L55 30 L88 45 Z"
+            stroke="#D4AF37"
+            stroke-width="1"
+            fill="none"
+            transform="translate(0,25)"
+          />
+        </svg>
+      </div>
+      <div class="bg-mandala mandala-bottom-right">
+        <svg
+          viewBox="0 0 200 200"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="100"
+            cy="100"
+            r="92"
+            stroke="#D4AF37"
+            stroke-width="1.2"
+          />
+          <circle
+            cx="100"
+            cy="100"
+            r="68"
+            stroke="#D4AF37"
+            stroke-width="1"
+            stroke-dasharray="5 5"
+          />
+          <circle
+            cx="100"
+            cy="100"
+            r="42"
+            stroke="#D4AF37"
+            stroke-width="1.5"
+          />
+          <polygon
+            points="100,15 120,80 185,100 120,120 100,185 80,120 15,100 80,80"
+            stroke="#D4AF37"
+            stroke-width="1"
+            fill="none"
+          />
+        </svg>
+      </div>
+      <div class="floating-particles" id="particles-container"></div>
+
+      <div
+        class="envelope-wrapper"
+        id="open-envelope-btn"
+        role="button"
+        tabindex="0"
+        aria-label="আমন্ত্রণপত্র খুলুন"
+      >
+        <p class="envelope-top-note">প্রজাপতয়ে নমঃ</p>
+
+        <!-- White Royal Envelope -->
+        <div class="envelope-card" id="envelope-card">
+          <div class="envelope-border-inner"></div>
+          <div class="envelope-flap"></div>
+
+          <!-- Corner Kalka Doodles -->
+          <svg class="corner-kalka top-left" viewBox="0 0 60 60" fill="none">
+            <path
+              d="M5 55 C5 25, 25 5, 55 5 C35 12, 22 25, 18 42 C25 32, 35 25, 45 25 C30 32, 20 42, 5 55 Z"
+              fill="#C59B27"
+            />
+            <circle cx="14" cy="14" r="3" fill="#8B0000" />
+          </svg>
+          <svg class="corner-kalka top-right" viewBox="0 0 60 60" fill="none">
+            <path
+              d="M5 55 C5 25, 25 5, 55 5 C35 12, 22 25, 18 42 C25 32, 35 25, 45 25 C30 32, 20 42, 5 55 Z"
+              fill="#C59B27"
+            />
+            <circle cx="14" cy="14" r="3" fill="#8B0000" />
+          </svg>
+
+          <div class="envelope-content">
+            <span class="sador-nimontron">সাদর নিমন্ত্রণ</span>
+
+            <!-- Royal Wax Seal Stamp with "শুভ পরিণয়" -->
+            <div class="wax-stamp">
+              <div class="stamp-ring">
+                <span class="stamp-text">শুভ পরিণয়</span>
+              </div>
+            </div>
+
+            <div class="envelope-names-en">
+              <h1>Surajit <span>&amp;</span> Alangkrita</h1>
+            </div>
+          </div>
+        </div>
+
+        <p class="click-to-open">Click to open</p>
+      </div>
+    </div>
+
+    <!-- ==========================================
+         2. MAIN WEDDING INVITATION CARD
+    =========================================== -->
+    <main id="main-card" class="main-card hidden">
+      <!-- SECTION 1: HERO SECTION (CRIMSON & GOLD WITH MOVING MOTIFS) -->
+      <section class="hero-section">
+        <!-- Animated SVG Mandala Background (No Couple Photos Here) -->
+        <div class="hero-animated-bg">
+          <svg class="hero-mandala-spin" viewBox="0 0 400 400" fill="none">
+            <circle
+              cx="200"
+              cy="200"
+              r="185"
+              stroke="rgba(212, 175, 55, 0.22)"
+              stroke-width="1.5"
+              stroke-dasharray="8 6"
+            />
+            <circle
+              cx="200"
+              cy="200"
+              r="150"
+              stroke="rgba(212, 175, 55, 0.18)"
+              stroke-width="1"
+            />
+            <circle
+              cx="200"
+              cy="200"
+              r="115"
+              stroke="rgba(212, 175, 55, 0.25)"
+              stroke-width="1.5"
+              stroke-dasharray="3 5"
+            />
+            <polygon
+              points="200,20 235,165 380,200 235,235 200,380 165,235 20,200 165,165"
+              stroke="rgba(212, 175, 55, 0.16)"
+              stroke-width="1"
+              fill="none"
+            />
+            <polygon
+              points="200,20 235,165 380,200 235,235 200,380 165,235 20,200 165,165"
+              stroke="rgba(212, 175, 55, 0.16)"
+              stroke-width="1"
+              fill="none"
+              transform="rotate(45 200 200)"
+            />
+          </svg>
+        </div>
+
+        <div class="container hero-container reveal">
+          <!-- Traditional Bengali Topor & Mukut Custom Doodle -->
+          <div class="wedding-emblem">
+            <svg
+              viewBox="0 0 180 75"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <!-- Topor (Groom) -->
+              <path
+                d="M55 62 L35 62 L40 42 L48 22 L55 8 L62 22 L70 42 L75 62 Z"
+                fill="#FFFDF7"
+                stroke="#D4AF37"
+                stroke-width="2"
+              />
+              <path
+                d="M33 62 Q55 56 77 62"
+                stroke="#D4AF37"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <circle cx="55" cy="7" r="3" fill="#D4AF37" />
+              <!-- Swastika / Sacred Knot Center -->
+              <circle
+                cx="90"
+                cy="42"
+                r="11"
+                stroke="#D4AF37"
+                stroke-width="1.5"
+                fill="rgba(212,175,55,0.12)"
+              />
+              <path
+                d="M90 35 V49 M83 42 H97 M90 35 H95 M97 42 V47 M90 49 H85 M83 42 V37"
+                stroke="#D4AF37"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+              <!-- Mukut (Bride) -->
+              <path
+                d="M105 62 Q125 32 145 62 Z"
+                fill="#FFFDF7"
+                stroke="#D4AF37"
+                stroke-width="2"
+              />
+              <path
+                d="M113 52 Q125 22 137 52"
+                stroke="#D4AF37"
+                stroke-width="1.5"
+                fill="none"
+              />
+              <circle cx="125" cy="34" r="3" fill="#D4AF37" />
+            </svg>
+          </div>
+
+          <p class="hero-subtitle">॥ শুভ বিবাহ ॥</p>
+
+          <h1 class="hero-couple-names">
+            সুরজিৎ
+            <span class="ampersand-bn">ও</span>
+            অলংকৃতা
+          </h1>
+
+          <div class="gold-divider">
+            <span></span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"
+                fill="#D4AF37"
+              />
+            </svg>
+            <span></span>
+          </div>
+
+          <p class="hero-tagline">
+            “দুটি হৃদয়, দুটি পরিবার — ভালোবাসা ও আশীর্বাদে শুরু হচ্ছে এক নতুন
+            পথচলা”
+          </p>
+
+          <div class="scroll-indicator">
+            <span>নিচে স্ক্রল করুন</span>
+            <div class="scroll-line"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: BRIDE & GROOM INTRODUCTION (WARM IVORY CREAM) -->
+      <section class="section-ivory couple-intro-section">
+        <div class="container">
+          <!-- Bride Card (Alangkrita Koley) -->
+          <div class="person-card reveal">
+            <div class="photo-frame-wrapper">
+              <div class="rotating-aura"></div>
+              <div class="photo-frame">
+                <img src="assets/alangkrita.jpeg" alt="অলংকৃতা কোলে" />
+              </div>
+              <!-- Lotus Doodle Badge -->
+              <div class="frame-doodle">
+                <svg viewBox="0 0 60 30" fill="none">
+                  <path
+                    d="M30 4 C24 14, 24 22, 30 26 C36 22, 36 14, 30 4 Z"
+                    fill="#9E1B32"
+                  />
+                  <path
+                    d="M22 10 C14 15, 14 23, 27 26 C23 20, 22 15, 22 10 Z"
+                    fill="#D4AF37"
+                  />
+                  <path
+                    d="M38 10 C46 15, 46 23, 33 26 C37 20, 38 15, 38 10 Z"
+                    fill="#D4AF37"
+                  />
+                </svg>
+              </div>
+            </div>
+
+            <div class="person-details">
+              <span class="relation-tag">আমাদের আদরের মেয়ে</span>
+              <h2 class="person-name">অলংকৃতা কোলে</h2>
+              <p class="person-desc">
+                স্নেহ, মমতা আর আলপনার রঙে রাঙানো আমাদের ঘরের লক্ষ্মী; আজ নতুন
+                সংসারের আঙিনায় প্রথম পা রাখতে চলেছে সবার আশীর্বাদ মাথায় নিয়ে।
+              </p>
+            </div>
+          </div>
+
+          <!-- Love Doodle Connector in Bengali -->
+          <div class="love-connector reveal">
+            <svg class="kalka-wave" viewBox="0 0 220 50" fill="none">
+              <path
+                d="M10 25 Q60 5, 110 25 T210 25"
+                stroke="#C59B27"
+                stroke-width="1.5"
+                fill="none"
+              />
+              <path
+                d="M98 25 C98 18, 108 16, 110 22 C112 16, 122 18, 122 25 C122 33, 110 40, 110 40 C110 40, 98 33, 98 25 Z"
+                fill="#9E1B32"
+              />
+            </svg>
+            <span class="connector-text">সাতপাকে বাঁধা দুটি প্রাণ</span>
+          </div>
+
+          <!-- Groom Card (Surajit Pal) -->
+          <div class="person-card groom-card reveal">
+            <div class="photo-frame-wrapper">
+              <div class="rotating-aura"></div>
+              <div class="photo-frame">
+                <img src="assets/surajit.jpeg" alt="সুরজিৎ পাল" />
+              </div>
+              <div class="frame-doodle">
+                <svg viewBox="0 0 60 30" fill="none">
+                  <path
+                    d="M30 4 C24 14, 24 22, 30 26 C36 22, 36 14, 30 4 Z"
+                    fill="#9E1B32"
+                  />
+                  <path
+                    d="M22 10 C14 15, 14 23, 27 26 C23 20, 22 15, 22 10 Z"
+                    fill="#D4AF37"
+                  />
+                  <path
+                    d="M38 10 C46 15, 46 23, 33 26 C37 20, 38 15, 38 10 Z"
+                    fill="#D4AF37"
+                  />
+                </svg>
+              </div>
+            </div>
+
+            <div class="person-details">
+              <span class="relation-tag">আমাদের স্নেহের ছেলে</span>
+              <h2 class="person-name">সুরজিৎ পাল</h2>
+              <p class="person-desc">
+                দায়িত্ববোধ, ভালোবাসা আর পরিবারের মূল্যবোধকে সঙ্গী করে জীবনের এক
+                সুন্দর ও পবিত্র অধ্যায়ের সূচনা করতে চলেছে।
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: FAMILY DETAILS (SOFT BLUSH & CRIMSON ACCENTS) -->
+      <section class="section-blush family-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-kicker">বন্ধন ও পরিচয়</span>
+            <h2 class="section-title">দুই বাড়ির গল্প আজ এক আঙিনায়</h2>
+            <div class="title-underline"></div>
+          </div>
+
+          <div class="family-grid reveal">
+            <!-- Left Side: Bor Pokkho -->
+            <div class="family-box">
+              <div class="family-badge">বর পক্ষ</div>
+              <h3 class="family-surname">পাল পরিবার</h3>
+              <ul class="family-members">
+                <li>
+                  <span class="role">পিতা</span>
+                  <strong>শ্রী বাসুদেব পাল</strong>
+                </li>
+                <li>
+                  <span class="role">মাতা</span>
+                  <strong>শ্রীমতী পুতুল পাল</strong>
+                </li>
+                <li>
+                  <span class="role">ভ্রাতা</span>
+                  <strong>শ্রী শুভাশীষ পাল</strong>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Center Vertical Line Divider -->
+            <div class="family-center-divider">
+              <div class="vertical-line"></div>
+              <div class="center-knot">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <circle
+                    cx="14"
+                    cy="14"
+                    r="12"
+                    fill="#8B0000"
+                    stroke="#D4AF37"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M14 8 L16 12 L20 14 L16 16 L14 20 L12 16 L8 14 L12 12 Z"
+                    fill="#D4AF37"
+                  />
+                </svg>
+              </div>
+              <div class="vertical-line"></div>
+            </div>
+
+            <!-- Right Side: Kone Pokkho -->
+            <div class="family-box">
+              <div class="family-badge">কনে পক্ষ</div>
+              <h3 class="family-surname">কোলে পরিবার</h3>
+              <ul class="family-members">
+                <li>
+                  <span class="role">পিতা</span>
+                  <strong>শ্রী অশোক কোলে</strong>
+                </li>
+                <li>
+                  <span class="role">মাতা</span>
+                  <strong>শ্রীমতী চন্দনা কোলে</strong>
+                </li>
+                <li>
+                  <span class="role">ভগিনী</span>
+                  <strong>শ্রীমতী কোয়েল চক্রবর্তী</strong>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: SHUBHO DIN & LIVE COUNTDOWN (ROYAL CRIMSON) -->
+      <section class="section-crimson countdown-section">
+        <div class="container reveal">
+          <div class="section-header light">
+            <span class="section-kicker">মঙ্গলক্ষণ</span>
+            <h2 class="section-title">শুভ দিন</h2>
+          </div>
+
+          <div class="date-showcase-card">
+            <div class="date-en-big">19.02.2027</div>
+            <div class="date-divider-small"></div>
+            <div class="date-bn-big">বাংলা — ৬ই ফাল্গুন, ১৪৩৩</div>
+            <p class="date-day">শুক্রবার (Friday)</p>
+          </div>
+
+          <p class="countdown-label">শুভ মুহূর্তের আর বাকি</p>
+          <div class="countdown-grid" id="countdown-box">
+            <div class="time-box">
+              <span class="time-num" id="cd-days">00</span>
+              <span class="time-unit">দিন</span>
+            </div>
+            <div class="time-box">
+              <span class="time-num" id="cd-hours">00</span>
+              <span class="time-unit">ঘণ্টা</span>
+            </div>
+            <div class="time-box">
+              <span class="time-num" id="cd-minutes">00</span>
+              <span class="time-unit">মিনিট</span>
+            </div>
+            <div class="time-box">
+              <span class="time-num" id="cd-seconds">00</span>
+              <span class="time-unit">সেকেন্ড</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: NIMONTRON PATRA & COUPLE PORTRAIT (WARM IVORY) -->
+      <section class="section-ivory invitation-section">
+        <div class="container">
+          <div class="nimontron-paper reveal">
+            <!-- Decorative Top Alpana Arc -->
+            <svg class="paper-top-doodle" viewBox="0 0 240 45" fill="none">
+              <path
+                d="M20 40 C70 5, 170 5, 220 40"
+                stroke="#C59B27"
+                stroke-width="1.5"
+                fill="none"
+              />
+              <path
+                d="M50 40 C90 15, 150 15, 190 40"
+                stroke="#9E1B32"
+                stroke-width="1"
+                stroke-dasharray="3 3"
+                fill="none"
+              />
+              <circle cx="120" cy="14" r="5" fill="#9E1B32" />
+            </svg>
+
+            <span class="nimontron-kicker">নিমন্ত্রণ পত্র</span>
+            <h2 class="nimontron-heading">শুভ বিবাহের সাদর আমন্ত্রণ</h2>
+
+            <p class="nimontron-body">
+              মহাশয় / মহাশয়া,<br /><br />
+              পরম করুণাময়ের অসীম কৃপায় ও গুরুজনদের আশীর্বাদে আগামী
+              <strong>19.02.2027</strong> (বাংলা <strong>৬ই ফাল্গুন</strong>),
+              শুক্রবার আমাদের পরমাত্মীয় <strong>সুরজিৎ</strong> ও
+              <strong>অলংকৃতা</strong>-র শুভ পরিণয় সুসম্পন্ন হতে চলেছে।
+              <br /><br />
+              এই আনন্দঘন ও মাঙ্গলিক অনুষ্ঠানে আপনার ও আপনার পরিবারের সাদর
+              উপস্থিতি এবং আন্তরিক আশীর্বাদ একান্তভাবে কামনা করি।
+            </p>
+
+            <div class="nimontron-couple-names">
+              <span>সুরজিৎ</span>
+              <small>শুভ পরিণয়</small>
+              <span>অলংকৃতা</span>
+            </div>
+
+            <!-- Couple Portrait Framed Inside Invitation -->
+            <div class="couple-portrait-box">
+              <div class="couple-frame-inner">
+                <img src="assets/couple.jpeg" alt="সুরজিৎ ও অলংকৃতা" />
+              </div>
+              <p class="couple-caption">“চিরবন্ধনের অঙ্গীকারে”</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: ANUSHTHAN SUCHI / EVENTS & VENUES (SOFT BLUSH) -->
+      <section class="section-blush events-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-kicker">মাঙ্গলিক সূচি</span>
+            <h2 class="section-title">অনুষ্ঠান সূচি</h2>
+            <div class="title-underline"></div>
+          </div>
+
+          <div class="events-cards-wrapper">
+            <!-- Event 1: Shubho Bibaho -->
+            <div class="event-card reveal">
+              <div class="event-icon">
+                <!-- Wedding Fire / Yajna Custom Doodle -->
+                <svg viewBox="0 0 48 48" fill="none">
+                  <circle
+                    cx="24"
+                    cy="24"
+                    r="22"
+                    fill="#FFFDF7"
+                    stroke="#D4AF37"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M24 11 C28 17, 31 21, 28 27 C26 30, 22 30, 20 27 C17 22, 21 16, 24 11 Z"
+                    fill="#9E1B32"
+                  />
+                  <path d="M14 33 H34 L31 38 H17 L14 33 Z" fill="#D4AF37" />
+                </svg>
+              </div>
+              <h3 class="event-name">শুভ বিবাহ</h3>
+              <p class="event-date-en">Date: 19.02.2027 (Friday)</p>
+              <p class="event-date-bn">
+                বাংলা: ৬ই ফাল্গুন, ১৪৩৩ • সান্ধ্য লগ্ন
+              </p>
+
+              <div class="venue-box">
+                <span class="venue-label">বিবাহ বাসর</span>
+                <h4 class="venue-title-bn">শিখা প্যালেস, হুগলি</h4>
+                <p class="venue-sub-en">Shikha Palace, Hooghly, West Bengal</p>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Shikha+Palace+Hooghly+West+Bengal"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="map-btn"
+                >
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  লোকেশন দেখুন (Google Maps)
+                </a>
+              </div>
+            </div>
+
+            <!-- Event 2: Preeti Bhoj / Reception (Next Day: 20.02.2027) -->
+            <div class="event-card reveal">
+              <div class="event-icon">
+                <!-- Traditional Kalash / Mangal Ghat Doodle -->
+                <svg viewBox="0 0 48 48" fill="none">
+                  <circle
+                    cx="24"
+                    cy="24"
+                    r="22"
+                    fill="#FFFDF7"
+                    stroke="#D4AF37"
+                    stroke-width="1.5"
+                  />
+                  <ellipse cx="24" cy="29" rx="9" ry="8" fill="#9E1B32" />
+                  <rect
+                    x="20"
+                    y="19"
+                    width="8"
+                    height="3"
+                    rx="1"
+                    fill="#D4AF37"
+                  />
+                  <path
+                    d="M18 18 Q24 11 30 18"
+                    stroke="#2E7D32"
+                    stroke-width="2"
+                    fill="none"
+                  />
+                  <circle cx="24" cy="14" r="3" fill="#D4AF37" />
+                </svg>
+              </div>
+              <h3 class="event-name">প্রীতিভোজ (বৌভাত)</h3>
+              <p class="event-date-en">Date: 20.02.2027 (Saturday)</p>
+              <p class="event-date-bn">
+                বাংলা: ৭ই ফাল্গুন, ১৪৩৩ • সন্ধ্যা ৭টা হইতে
+              </p>
+
+              <div class="venue-box">
+                <span class="venue-label">প্রীতিভোজ প্রাঙ্গণ</span>
+                <h4 class="venue-title-bn">শক্তি কুঞ্জ, হুগলি</h4>
+                <p class="venue-sub-en">Shakti Kunjo, Hooghly, West Bengal</p>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Shakti+Kunjo+Hooghly+West+Bengal"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="map-btn"
+                >
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  লোকেশন দেখুন (Google Maps)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: HEARTFELT CLOSING & NOTES (ROYAL CRIMSON FOOTER) -->
+      <footer class="footer-section">
+        <div class="container reveal">
+          <!-- Palki / Floral Divider Doodle -->
+          <div class="footer-doodle">
+            <svg width="120" height="32" viewBox="0 0 120 32" fill="none">
+              <path
+                d="M10 16 H45 M75 16 H110"
+                stroke="#D4AF37"
+                stroke-width="1.2"
+              />
+              <path
+                d="M60 6 L64 13 L71 16 L64 19 L60 26 L56 19 L49 16 L56 13 Z"
+                fill="#D4AF37"
+              />
+            </svg>
+          </div>
+
+          <h2 class="asben-kintu">“আসবেন কিন্তু...”</h2>
+
+          <p class="sweet-closing-lines">
+            আপনাদের স্নেহ, আশীর্বাদ ও প্রাণবন্ত উপস্থিতি ছাড়া আমাদের এই আনন্দ
+            অসম্পূর্ণ।<br />
+            সব ব্যস্ততা সরিয়ে রেখে আমাদের নতুন জীবনের শুরুতে পাশে থাকবেন — এই
+            প্রত্যাশায় রইলাম।
+          </p>
+
+          <div class="special-notes-box">
+            <span class="notes-title">বিশেষ দ্রষ্টব্য</span>
+            <p>
+              • আপনাদের আশীর্বাদ ও শুভেচ্ছাই আমাদের জীবনের শ্রেষ্ঠ উপহার।<br />
+              • পত্র দ্বারা নিমন্ত্রণের ত্রুটি মার্জনীয়।
+            </p>
+          </div>
+
+          <div class="footer-signoff">
+            <p>ইতি — পাল ও কোলে পরিবারবর্গ</p>
+            <span class="footer-en-tag"
+              >Surajit &amp; Alangkrita • 19.02.2027</span
+            >
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
